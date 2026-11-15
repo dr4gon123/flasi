@@ -140,6 +140,6 @@ Apache-2.0 license - See [LICENSE](LICENSE) for details
 
 ## 👥 Authors
 
-- Logstash pipelines, Elasticsearch config: [@hoat23](https://github.com/hoat23) & [@dr4gon123](https://github.com/dr4gon123)
-- Datasets, Kibana/Grafana dashboards, Vector pipelines, Victoria Logs: [@dr4gon123](https://github.com/dr4gon123)
 - Current maintenance and development: [@dr4gon123](https://github.com/dr4gon123)
+- Datasets, Kibana/Grafana dashboards, Vector pipelines, Victoria Logs: [@dr4gon123](https://github.com/dr4gon123)
+- Logstash pipelines, Elasticsearch config: [@hoat23](https://github.com/hoat23) & [@dr4gon123](https://github.com/dr4gon123)
